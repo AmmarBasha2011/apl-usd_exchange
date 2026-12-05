@@ -1,0 +1,20 @@
+{
+  "name": "usd_exchange",
+  "package": "usd-exchange",
+  "version": "1.0.0",
+  "title": "مكتبة usd_exchange — مكتبة pxr للغة APL للغة APL",
+  "description": "مكتبة pxr للغة APL. كلمات عربية للغة APL تلف حزمة pxr.",
+  "entry": "usd_exchange_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "usd-exchange"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "usd_exchange"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-usd_exchange"
+}
